@@ -66,9 +66,9 @@ near-future reminder times. Do not use real health information in screenshots or
 
 | Scenario | Expected result |
 |---|---|
-| Tap with the app open | Correct medication, amount, unit and actual scheduled time appear |
-| Tap with the app in background | Same dose detail opens, with Home as its Back destination |
-| Tap after closing the app normally | Splash restores the session or login appears; then the same event opens |
+| Reminder arrives with the app open | Android and iOS open the focused alarm screen; the banner/sound is also presented by the OS |
+| Tap with the app in background | The focused alarm screen opens, with Home as its Back destination |
+| Tap after closing the app normally | Splash restores the session or login appears; then the focused alarm screen opens |
 | Tap with Remember me disabled after a restart | Login is required before any dose data is displayed |
 | Sign into a different account after the tap | Unavailable state; no original account details or actions |
 | Two different reminders | Each opens its own event; no repeated detail-screen stack |
@@ -88,6 +88,10 @@ near-future reminder times. Do not use real health information in screenshots or
 - iOS planning is bounded to 60 pending alerts. Beyond that window the app must be opened
   again; delivery is never assumed to imply a taken dose. Android replenishes its window
   from the alarm receiver as well as normal synchronization.
+- iOS does not allow a local notification to launch the app or take over the lock screen.
+  From background or the lock screen, the person must tap the notification; that tap opens
+  the focused alarm screen. If the app is already in the foreground, delivery opens it
+  immediately.
 - OS permission denial, approximate alarm mode, force-stop and background restrictions can
   delay or prevent delivery. Force-stopping an Android app is not an ordinary cold start.
 - Device-current timezone determines new planned times; old notifications are revalidated

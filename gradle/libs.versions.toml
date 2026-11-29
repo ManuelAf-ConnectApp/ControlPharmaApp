@@ -1,7 +1,7 @@
 [versions]
 googleCodeScanner = "16.1.0"
 googleOssLicenses = "17.5.2"
-agp = "9.4.1"
+agp = "9.5.2"
 android-compileSdk = "37"
 android-minorApiLevel = "1"
 android-minSdk = "26"

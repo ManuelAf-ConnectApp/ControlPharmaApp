@@ -6,99 +6,37 @@
 	objectVersion = 77;
 	objects = {
 
-/* Begin PBXBuildFile section */
-		70BFDF063062DA4200071B29 /* MiBotiquinApp.app in Embed App Clips */ = {isa = PBXBuildFile; fileRef = 70BFDEFA3062DA4100071B29 /* MiBotiquinApp.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
-/* End PBXBuildFile section */
-
-/* Begin PBXContainerItemProxy section */
-		70BFDF043062DA4200071B29 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 7B15BD12D8ADFF62B095A1C6 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 70BFDEF93062DA4100071B29;
-			remoteInfo = MiBotiquinApp;
-		};
-/* End PBXContainerItemProxy section */
-
-/* Begin PBXCopyFilesBuildPhase section */
-		70BFDF073062DA4200071B29 /* Embed App Clips */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "$(CONTENTS_FOLDER_PATH)/AppClips";
-			dstSubfolderSpec = 16;
-			files = (
-				70BFDF063062DA4200071B29 /* MiBotiquinApp.app in Embed App Clips */,
-			);
-			name = "Embed App Clips";
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-/* End PBXCopyFilesBuildPhase section */
-
 /* Begin PBXFileReference section */
 		2B6D6DA03C7611C0FA30348D /* Mi Botiquin App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Mi Botiquin App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		70BFDEFA3062DA4100071B29 /* MiBotiquinApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MiBotiquinApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		06008922F557D13FD6224FFA /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
+		06008922F557D13FD6224FFA /* Exceptions for "iosApp" folder in "iosApp" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
 			target = 4698482ED45949698A641FC4 /* iosApp */;
 		};
-		70BFDF0B3062DA4200071B29 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-			);
-			target = 70BFDEF93062DA4100071B29 /* MiBotiquinApp */;
-		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		1637C7337942167BFEB27BCC /* Configuration */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			explicitFileTypes = {
-			};
-			explicitFolders = (
-			);
 			path = Configuration;
 			sourceTree = "<group>";
 		};
 		40387EA4636C0A2CEF405AFB /* iosApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				06008922F557D13FD6224FFA /* PBXFileSystemSynchronizedBuildFileExceptionSet */,
-			);
-			explicitFileTypes = {
-			};
-			explicitFolders = (
+				06008922F557D13FD6224FFA /* Exceptions for "iosApp" folder in "iosApp" target */,
 			);
 			path = iosApp;
-			sourceTree = "<group>";
-		};
-		70BFDEFB3062DA4100071B29 /* MiBotiquinApp */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				70BFDF0B3062DA4200071B29 /* PBXFileSystemSynchronizedBuildFileExceptionSet */,
-			);
-			explicitFileTypes = {
-			};
-			explicitFolders = (
-			);
-			path = MiBotiquinApp;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		70BFDEF73062DA4100071B29 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		CC94BF9D128B3FA409A02C92 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -113,7 +51,6 @@
 			isa = PBXGroup;
 			children = (
 				2B6D6DA03C7611C0FA30348D /* Mi Botiquin App.app */,
-				70BFDEFA3062DA4100071B29 /* MiBotiquinApp.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -123,7 +60,6 @@
 			children = (
 				1637C7337942167BFEB27BCC /* Configuration */,
 				40387EA4636C0A2CEF405AFB /* iosApp */,
-				70BFDEFB3062DA4100071B29 /* MiBotiquinApp */,
 				829651D918FC8F21697BD137 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -139,12 +75,10 @@
 				32A860BAF2DB2A4554EA1CCD /* Sources */,
 				CC94BF9D128B3FA409A02C92 /* Frameworks */,
 				6D5A4FD0C8D519064749DC0F /* Resources */,
-				70BFDF073062DA4200071B29 /* Embed App Clips */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				70BFDF053062DA4200071B29 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				40387EA4636C0A2CEF405AFB /* iosApp */,
@@ -155,28 +89,6 @@
 			productName = iosApp;
 			productReference = 2B6D6DA03C7611C0FA30348D /* Mi Botiquin App.app */;
 			productType = "com.apple.product-type.application";
-		};
-		70BFDEF93062DA4100071B29 /* MiBotiquinApp */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 70BFDF0A3062DA4200071B29 /* Build configuration list for PBXNativeTarget "MiBotiquinApp" */;
-			buildPhases = (
-				70BFDEF63062DA4100071B29 /* Sources */,
-				70BFDEF73062DA4100071B29 /* Frameworks */,
-				70BFDEF83062DA4100071B29 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				70BFDEFB3062DA4100071B29 /* MiBotiquinApp */,
-			);
-			name = MiBotiquinApp;
-			packageProductDependencies = (
-			);
-			productName = MiBotiquinApp;
-			productReference = 70BFDEFA3062DA4100071B29 /* MiBotiquinApp.app */;
-			productType = "com.apple.product-type.application.on-demand-install-capable";
 		};
 /* End PBXNativeTarget section */
 
@@ -190,9 +102,6 @@
 				TargetAttributes = {
 					4698482ED45949698A641FC4 = {
 						CreatedOnToolsVersion = 16.2;
-					};
-					70BFDEF93062DA4100071B29 = {
-						CreatedOnToolsVersion = 27.0;
 					};
 				};
 			};
@@ -211,20 +120,12 @@
 			projectRoot = "";
 			targets = (
 				4698482ED45949698A641FC4 /* iosApp */,
-				70BFDEF93062DA4100071B29 /* MiBotiquinApp */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		6D5A4FD0C8D519064749DC0F /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		70BFDEF83062DA4100071B29 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -263,22 +164,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		70BFDEF63062DA4100071B29 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXSourcesBuildPhase section */
-
-/* Begin PBXTargetDependency section */
-		70BFDF053062DA4200071B29 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 70BFDEF93062DA4100071B29 /* MiBotiquinApp */;
-			targetProxy = 70BFDF043062DA4200071B29 /* PBXContainerItemProxy */;
-		};
-/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		0B79EFE5F874797BE6F68619 /* Debug */ = {
@@ -415,80 +301,6 @@
 			};
 			name = Debug;
 		};
-		70BFDF083062DA4200071B29 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = MiBotiquinApp/MiBotiquinApp.entitlements;
-				CODE_SIGN_IDENTITY = "Apple Development";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = MiBotiquinApp/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "Mi Botiquín App";
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETING_VERSION = 1.1;
-				PRODUCT_BUNDLE_IDENTIFIER = com.connectapp.mibotiquinapp.Clip;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		70BFDF093062DA4200071B29 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = MiBotiquinApp/MiBotiquinApp.entitlements;
-				CODE_SIGN_IDENTITY = "Apple Development";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = MiBotiquinApp/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "Mi Botiquín App";
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETING_VERSION = 1.1;
-				PRODUCT_BUNDLE_IDENTIFIER = com.connectapp.mibotiquinapp.Clip;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Release;
-		};
 		71BD8B2A7D60C3E0484BC2F0 /* Release */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReferenceAnchor = 1637C7337942167BFEB27BCC /* Configuration */;
@@ -567,15 +379,6 @@
 			buildConfigurations = (
 				6B2101FDAB08BCC6C6E5B356 /* Debug */,
 				1C3DD0870DD5B723FD7B2F58 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		70BFDF0A3062DA4200071B29 /* Build configuration list for PBXNativeTarget "MiBotiquinApp" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				70BFDF083062DA4200071B29 /* Debug */,
-				70BFDF093062DA4200071B29 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

@@ -29,6 +29,12 @@ class IOSNotificationManager(private val navigation: ReminderNavigation) : Notif
     private companion object {
         // Margen bajo el límite de 64 de iOS para no desplazar otras notificaciones locales.
         const val MAX_PENDING_REMINDERS = 60
+        const val DOSE_EVENT_ID_KEY = "dose_event_id"
+    }
+
+    private fun openAlarm(notification: UNNotification) {
+        val eventId = notification.request.content.userInfo[DOSE_EVENT_ID_KEY] as? String ?: return
+        navigation.open(eventId, showAsAlarm = true)
     }
 
     // Held as a strong reference: `UNUserNotificationCenter.delegate` is a weak property,
@@ -39,8 +45,9 @@ class IOSNotificationManager(private val navigation: ReminderNavigation) : Notif
             willPresentNotification: UNNotification,
             withCompletionHandler: (UNNotificationPresentationOptions) -> Unit
         ) {
-            // Without this delegate, iOS silently drops local notifications
-            // when the app is in the foreground instead of showing them.
+            // iOS cannot launch a full-screen app UI from the lock screen. When the app is
+            // already active, however, the alarm can interrupt directly in the shared UI.
+            openAlarm(willPresentNotification)
             withCompletionHandler(
                 UNNotificationPresentationOptionBanner or
                     UNNotificationPresentationOptionSound or
@@ -54,8 +61,9 @@ class IOSNotificationManager(private val navigation: ReminderNavigation) : Notif
             withCompletionHandler: () -> Unit
         ) {
             if (didReceiveNotificationResponse.actionIdentifier != UNNotificationDismissActionIdentifier) {
-                val eventId = didReceiveNotificationResponse.notification.request.content.userInfo["dose_event_id"] as? String
-                if (eventId != null) navigation.open(eventId)
+                // From background or the lock screen, iOS requires an explicit tap. Once the
+                // app is brought to foreground, show the same focused alarm experience.
+                openAlarm(didReceiveNotificationResponse.notification)
             }
             withCompletionHandler()
         }
@@ -110,7 +118,7 @@ class IOSNotificationManager(private val navigation: ReminderNavigation) : Notif
                 setTitle(if (spanish) "Recordatorio de medicación" else "Medication reminder")
                 setBody(if (spanish) "Abre la app para revisar tu toma pendiente." else "Open the app to review your pending dose.")
                 setSound(UNNotificationSound.defaultSound())
-                setUserInfo(mapOf<Any?, Any?>("dose_event_id" to reminder.eventId))
+                setUserInfo(mapOf<Any?, Any?>(DOSE_EVENT_ID_KEY to reminder.eventId))
             }
             val trigger = UNTimeIntervalNotificationTrigger.triggerWithTimeInterval(
                 ((reminder.reminderAt - nowMillis) / 1000.0).coerceAtLeast(1.0), false)

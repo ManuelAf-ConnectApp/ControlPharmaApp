@@ -33,4 +33,12 @@ class ReminderNavigationTest {
         for (value in listOf("", "17", "https://example.com", "-1:2", "0:1", "1:2:3")) navigation.open(value)
         assertEquals(expected, navigation.request.value)
     }
+
+    @Test fun alarmRequestKeepsItsPresentationMode() {
+        val navigation = ReminderNavigation()
+
+        navigation.open("17:1770000000000", showAsAlarm = true)
+
+        assertTrue(navigation.request.value!!.showAsAlarm)
+    }
 }
